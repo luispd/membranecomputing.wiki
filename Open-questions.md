@@ -1,0 +1,3 @@
+-  We should probably get rid of the membranes. However, in your paper you have a paragraph where you argue that it is really necessary to have degradation zones and degradation will not work otherwise.
+-  Remove anti-proteins? => They might be confusing for a biologist
+-  Multicellular approach might be of interest
